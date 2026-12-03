@@ -25,3 +25,7 @@
 	- [Hisense](./table_smart/hisense/hisense.md)
 	- [Newline](./table_smart/newline/newline.md)
 	- [Viewsonic](./table_smart/viewsonic/viewsonic.md)
+
+# Servicii
+
+- [LLMHub](./llmhub/opencode.md)
